@@ -14,11 +14,13 @@ void moveZeroes(vector<int>& nums) {
             nonZeroPos++;
         }
 
+        // For debug purpose 
+        /*
         for (int num : nums) {
             cout << num << " ";
         }
         cout << endl;
-
+        */
     }
 }
 
